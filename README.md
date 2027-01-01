@@ -18,7 +18,7 @@
 [![License](https://img.shields.io/badge/License-SOSL_1.0-64748B?style=flat-square)](LICENSE)
 ![Source Available](https://img.shields.io/badge/Source-Available-0EA5E9?style=flat-square)
 
-[Discover](#discover-swift-os) • [Features](#features) • [Performance](#performance) • [Applications](#native-system-applications) • [Installation](#installation) • [Roadmap](#roadmap)
+[Discover](#discover-swift-os) • [Features](#features) • [Performance](#performance) • [Installation](#installation) • [Roadmap](#roadmap)
 
 </div>
 
@@ -139,7 +139,7 @@ We believe a beautiful operating system should also be a fast operating system.
 
 *The next generation of the Swift OS desktop is currently being refined.*
 
-Official screenshots of the desktop, Swift Explorer, Swift Settings, and other native applications will be published after validation.
+Official screenshots of the desktop and user interface will be published after validation.
 
 </div>
 
@@ -228,61 +228,6 @@ Official screenshots of the desktop, Swift Explorer, Swift Settings, and other n
 </table>
 
 The feature overview includes both existing functionality and actively developed capabilities. Availability may vary between releases.
-
-## Native System Applications
-
-Swift OS is developing its own integrated application suite to deliver a consistent experience across the entire operating system.
-
-### 📁 Swift Explorer
-
-**Your files. Organized your way.**
-
-Swift Explorer is designed to make everyday file management intuitive, efficient, and visually consistent.
-
-| Capability | Description |
-|---|---|
-| Tabbed Navigation | Manage multiple locations in a single window |
-| File Management | Organize, move, copy, rename, and manage files |
-| Integrated Search | Find files and directories efficiently |
-| Context Menus | Access relevant actions directly |
-| Storage Management | Explore connected storage devices |
-| Package Integration | Access supported software installation workflows |
-
-### ⚙️ Swift Settings
-
-**Complete control, without unnecessary complexity.**
-
-A centralized system configuration experience designed around accessibility and ease of use.
-
-| Category | Configuration |
-|---|---|
-| Appearance | Themes, wallpapers, and desktop preferences |
-| Display | Resolution, scaling, and screen configuration |
-| Personalization | Taskbar, Dock, and interface behavior |
-| Connectivity | Network and connected device preferences |
-| System | Power, storage, and application management |
-| Privacy & Security | Accounts, permissions, and security preferences |
-
-### 📊 Swift Task Manager
-
-**Understand what your computer is doing.**
-
-A native monitoring experience designed to provide meaningful information about system activity.
-
-- Real-time CPU and memory monitoring.
-- Application resource consumption.
-- Process management.
-- Background service visibility.
-- Storage activity.
-- System performance information.
-
-### 🖥️ Swift Desktop
-
-**The center of your Swift OS experience.**
-
-Our independently developed desktop interface brings together window management, application launching, notifications, personalization, and system controls.
-
-Designed to remain responsive, visually consistent, and efficient.
 
 ## Performance
 
@@ -533,21 +478,6 @@ flowchart LR
     style D fill:#1E293B,stroke:#64748B,color:#FFFFFF
     style E fill:#166534,stroke:#22C55E,color:#FFFFFF
 ```
-
-| Version | Development Focus |
-|---|---|
-| **v0.8.2** | Desktop redesign, stability, and optimization |
-| v0.8.3 | Desktop refinement and user experience |
-| v0.8.4 | Hardware and networking improvements |
-| v0.8.5 | Application ecosystem and developer tools |
-| v0.8.6 | Advanced performance optimization |
-| v0.8.7 | Security and update infrastructure |
-| v0.8.8 | Accessibility and internationalization |
-| v0.8.9 | Pre-release validation |
-| v0.9 | Public Beta |
-| v0.9.5 | Release Candidate |
-| **v1.0** | Stable Release |
-
 The roadmap is subject to change based on development progress and testing results.
 
 ## Our Engineering Decisions
@@ -593,40 +523,7 @@ You can support Swift OS by:
 
 <div align="center">
 
-[![Star Swift OS](https://img.shields.io/badge/⭐_STAR-SWIFT_OS-EAB308?style=for-the-badge)](https://github.com/ax1ron/Swift-OS)
-
-</div>
-
-## Founders & Developers
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="200">
-
-<img src="https://github.com/ax1ron.png?size=120" width="100" alt="ax1ron"/>
-
-### ax1ron
-
-**Co-Founder & Developer**
-
-[GitHub](https://github.com/ax1ron)
-
-</td>
-<td align="center" width="200">
-
-<img src="https://github.com/zarv3n.png?size=120" width="100" alt="zarv3n"/>
-
-### zarv3n
-
-**Co-Founder & Developer**
-
-</td>
-</tr>
-</table>
-
-**Independently developed. Built with ambition.**
+[![Star Swift OS](https://img.shields.io/badge/STAR-SWIFT_OS-EAB308?style=for-the-badge&logo=github)](https://github.com/ax1ron/Swift-OS)
 
 </div>
 
