@@ -1,122 +1,307 @@
-# Swift-OS License
+# SWIFT OS LICENSE
+## Version 1.0 — 2027
 
-## 1. Purpose and Scope
+Copyright (c) 2027 ax1ron and zarv3n.
+All rights reserved.
 
-Swift OS is a publicly accessible operating system project. Its source code is made available so that people can inspect the code, learn from its implementation, use the software for personal purposes, improve it for personal use, and contribute to the project.
+SPDX-License-Identifier: LicenseRef-SwiftOS-1.0
 
-Public access to the source code does not mean that all rights to use, copy, modify, or redistribute the software are granted.
+Official Project Repository:
+https://github.com/ax1ron/Swift-OS
 
-This license defines the permissions and restrictions applicable to Swift OS, subject to applicable law and any separate licenses governing third-party components.
+### 1. Purpose and Scope
 
-## 2. Permitted Uses
+Swift OS is made publicly available so that individuals can read, inspect, learn from, and review its source code, use official releases, and contribute to its development under the terms of this license.
 
-Subject to the terms of this license, you are permitted to:
+Public availability of the source code does not mean that Swift OS is open-source software, public-domain software, or that unrestricted reuse is permitted.
 
-- View, read, and inspect the Swift OS source code.
-- Use Swift OS free of charge for personal, non-commercial purposes.
-- Modify and improve Swift OS for your own personal use.
-- Study its architecture, implementation, and design.
-- Report bugs, suggest improvements, and submit contributions through GitHub.
-- Share links to the official Swift OS repository.
+Swift OS is distributed under a restricted source-available licensing model.
 
-Contributions submitted to the project may be reviewed, accepted, or rejected by the project maintainers.
+This license applies exclusively to original Swift OS source code, software components, documentation, branding, graphical assets, and other materials for which the copyright holders possess the necessary licensing rights, collectively referred to as the "Licensed Materials."
 
-## 3. Restrictions
+Third-party components remain subject to their respective licenses as described in Section 10.
 
-Without prior written permission from the copyright holder, you may not:
+### 2. Copyright Holders and Project Governance
 
-### 3.1. Reuse of Original Source Code
+The founding developers and copyright holders of the original Swift OS materials covered by this license are identified by their public pseudonyms:
 
-Copy, incorporate, or reuse original Swift OS source code or substantial portions of it in another operating system, software project, application, or product.
+- ax1ron
+- zarv3n
 
-This restriction does not prohibit independent implementations developed without copying protected Swift OS code, subject to applicable law.
+Together, they are referred to in this license as the "Copyright Holders," to the extent of their respective legal ownership and licensing rights.
 
-### 3.2. Redistribution
+The use of public pseudonyms does not constitute a waiver, transfer, or abandonment of intellectual property rights.
 
-Publish, distribute, sell, sublicense, or otherwise redistribute modified or unmodified copies of Swift OS, except where redistribution is expressly permitted by a separate written authorization or required by applicable law.
+Neither Copyright Holder shall unilaterally authorize third-party redistribution, commercial licensing, rebranding, ownership transfers, or alternative licensing of jointly owned Licensed Materials.
 
-### 3.3. Commercial Distribution
+Such authorization requires the express written approval of both Copyright Holders, unless they have established a separate written agreement providing otherwise.
 
-Sell Swift OS, offer it as part of a commercial product, or distribute it for commercial purposes without prior written permission.
+Changes to the licensing model of jointly owned Licensed Materials require the approval of both Copyright Holders.
 
-### 3.4. Project Identity and Branding
+These provisions do not establish ownership over third-party materials or override applicable law or separate ownership agreements.
 
-You may not rename, rebrand, or present Swift OS as your own original operating system.
+### 3. Permission to View
 
-You may not remove, replace, or misuse the Swift OS name, logo, trademarks, copyright notices, or other identifying materials in a manner that misrepresents the origin or ownership of the project.
+You are granted a limited, non-exclusive, non-transferable, royalty-free permission to access, read, inspect, and review the publicly available source code for personal learning, educational purposes, lawful security research, and code review, subject to applicable law and the hosting platform's terms.
 
-The Swift OS name and logo may be subject to separate trademark protections.
+This permission does not grant any general right to reuse, reproduce, modify, redistribute, sublicense, or commercially exploit the Licensed Materials.
 
-### 3.5. Copyright Notices
+### 4. Permission to Download, Install, and Use
 
-You may not remove, obscure, falsify, or alter copyright notices, license notices, or ownership information included in the source code or accompanying materials.
+You may download official Swift OS releases from authorized distribution channels, install them on devices you own or are authorized to use, and operate the software for personal, non-commercial purposes without paying a license fee.
 
-### 3.6. Unauthorized Derivative Distribution
+You may create copies reasonably necessary for installation, execution, recovery, and personal backup.
 
-You may not publish or distribute derivative versions of Swift OS, including modified builds or renamed versions, without prior written permission, except where applicable law provides otherwise.
+This permission includes the creation of bootable installation media and installation within virtual machines for personal use.
 
-## 4. Personal Modifications
+Such copies must retain all applicable copyright notices, license notices, and ownership information.
 
-You may modify Swift OS for personal, non-commercial use.
+Commercial use, commercial deployment, and redistribution of the Licensed Materials require prior express written permission from the Copyright Holders.
 
-Permission to modify the software for personal use does not automatically grant permission to publish, distribute, sell, sublicense, or incorporate those modifications into another project.
+Nothing in this section restricts the use of independently licensed third-party components or the creation and distribution of independent applications that merely run on Swift OS without incorporating the Licensed Materials.
 
-Any public release of modified versions remains subject to the restrictions in this license and applicable law.
+### 5. Restrictions
 
-## 5. Contributions
+Except as expressly permitted by this license, applicable law, or the relevant hosting platform's terms, you may not, without prior express written permission from the Copyright Holders:
 
-Community contributions are welcome through the official GitHub repository.
+(a) Copy, reproduce, extract, or reuse the Licensed Materials or any copyright-protected portion thereof.
 
-By submitting a contribution, you confirm that you have the right to submit that contribution and that doing so does not knowingly violate another party's rights.
+(b) Incorporate the Licensed Materials into another project, operating system, application, service, library, or product.
 
-Unless a separate written agreement states otherwise, contributors retain the rights they hold in their own contributions, while the use of those contributions within Swift OS remains subject to the applicable project terms and third-party licenses.
+(c) Modify, adapt, translate, transform, or create derivative works based on the Licensed Materials, except as expressly permitted for authorized contributions under Section 7.
 
-Submitting a contribution does not grant other users a general right to copy or reuse the original Swift OS code in unrelated projects.
+(d) Distribute, publish, sublicense, sell, rent, lease, transfer, mirror, or otherwise make unauthorized copies or derivative works available to others.
 
-The project maintainers may establish additional contribution guidelines.
+(e) Commercially exploit the Licensed Materials or use them to develop a competing product.
 
-## 6. Ownership and Intellectual Property
+(f) Remove, conceal, alter, or misrepresent copyright notices, license notices, authorship information, or ownership information.
 
-Swift OS source code, original documentation, project branding, and other original materials remain subject to the applicable intellectual property rights of their respective owners.
+(g) Repackage, rename, rebrand, or redistribute the Licensed Materials as another operating system, software product, or independent project.
 
-Except for the specific permissions expressly granted in this license, no additional rights are granted by implication or otherwise.
+(h) Publish unofficial builds, modified ISO images, repackaged installers, or derivative distributions containing the Licensed Materials.
 
-Third-party components, libraries, fonts, drivers, and other included materials may be governed by separate licenses. Those licenses continue to apply to their respective components.
+(i) Claim authorship, ownership, official endorsement, or exclusive rights over Licensed Materials created by other rights holders.
 
-Nothing in this license is intended to override rights that cannot lawfully be restricted.
+(j) Grant third parties rights to the Licensed Materials that you have not been expressly authorized to grant.
 
-## 7. No Warranty
+(k) Misrepresent unauthorized copies or derivative works as independently developed software.
 
-Swift OS is provided "AS IS", without warranties of any kind, to the maximum extent permitted by applicable law.
+(l) Distribute the Licensed Materials under another license without the necessary authorization of the Copyright Holders.
 
-The project maintainers do not guarantee that the software will be error-free, secure, reliable, or suitable for any particular purpose.
+These restrictions apply only to rights that the Copyright Holders are legally entitled to control. They do not restrict independently developed software, general ideas, programming concepts, or activities protected by applicable law.
 
-Nothing in this section excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
+### 6. Name, Logo, Branding, and Identity
 
-## 8. Requests for Permission
+The Swift OS name, SwiftOS name, falcon logo, original visual identity, branding assets, and associated identifiers are reserved by their respective rights holders to the extent protected by applicable law.
 
-Requests for permission to redistribute Swift OS, use its original source code in another project, create a publicly distributed derivative version, or use the project commercially must be submitted to the copyright holder.
+Without prior express written permission, you may not:
 
-Contact: [Official Contact Email or Project URL]
+(a) Use Swift OS branding in a manner that falsely suggests official affiliation, sponsorship, endorsement, or ownership.
 
-Permission is valid only when expressly granted in writing by an authorized rights holder.
+(b) Distribute unauthorized versions of the Licensed Materials under the Swift OS name or branding.
 
-## 9. Violations
+(c) Remove or replace Swift OS branding for the purpose of presenting an unauthorized copy or derivative work as an independently developed operating system.
 
-Unauthorized use of Swift OS may constitute a violation of applicable copyright, trademark, or other intellectual property laws.
+(d) Use protected Swift OS branding in commercial products, services, advertisements, or unauthorized distributions.
 
-The copyright holder reserves the rights and remedies available under applicable law.
+(e) Falsely represent yourself or another person as the original creator, owner, or official maintainer of Swift OS.
 
-## 10. Governing Law and Severability
+(f) Misrepresent the authorship or development history of Swift OS, including the contributions of ax1ron and zarv3n.
 
-This license is subject to applicable law.
+Truthful references to Swift OS for educational purposes, independent reviews, news reporting, compatibility information, and other lawful purposes remain permitted.
 
-If any provision is found unenforceable, that provision shall be limited to the minimum extent necessary, and the remaining provisions shall remain effective to the extent permitted by law.
+Nothing in this section constitutes a claim of registered trademark status unless such registration has actually been obtained.
 
-## 11. Acceptance
+### 7. Contributions
 
-By exercising rights granted under this license, you agree to comply with its applicable terms.
+Individuals may contribute to Swift OS through authorized project channels, including bug reports, feature proposals, documentation improvements, translations, and source code contributions.
 
-If you do not agree to these terms, do not exercise the permissions granted by this license.
+For the limited purpose of preparing and submitting contributions to the official Swift OS project, contributors may create and modify copies of the Licensed Materials as reasonably necessary.
 
-**Swift OS — Copyright (c) 2027 Swift OS Contributors. All rights reserved.**
+This permission does not authorize independent distribution or commercial exploitation of modified versions, except where permitted under Section 11.
+
+By expressly accepting these contribution terms and intentionally submitting a contribution for inclusion in Swift OS, unless a separate written agreement states otherwise, the contributor grants the Copyright Holders a worldwide, perpetual, irrevocable, non-exclusive, royalty-free license to reproduce, modify, adapt, incorporate, distribute, sublicense, and otherwise use that contribution as part of Swift OS, including future versions and licensing arrangements.
+
+Contributors retain ownership of their original contributions unless a separate written copyright assignment provides otherwise.
+
+Contributors must have the legal rights necessary to submit their contributions and grant the permissions described in this section.
+
+Contributions containing unauthorized third-party code, confidential information, or incompatible licensing terms must not be submitted.
+
+The Copyright Holders may establish additional contribution requirements or require a separate Contributor License Agreement.
+
+Submitting a contribution does not grant the contributor or the public any additional rights to the existing Licensed Materials.
+
+### 8. Ownership and Intellectual Property
+
+Swift OS and its original Licensed Materials remain protected by applicable copyright and intellectual property laws.
+
+All rights not expressly granted under this license are reserved by their respective copyright holders.
+
+Downloading, installing, accessing, reviewing, or contributing to Swift OS does not transfer ownership of the Licensed Materials.
+
+No ownership rights, trademark rights, patent rights, or other intellectual property rights are transferred or granted by implication, except for permissions expressly stated in this license or required by applicable law.
+
+Existing third-party copyright and ownership notices must be preserved.
+
+Public access to the project does not constitute abandonment of intellectual property rights.
+
+### 9. Official Releases and Distribution
+
+Official Swift OS releases may include ISO images, installation programs, recovery images, updates, packages, documentation, and other distribution materials.
+
+The official project repository is:
+
+https://github.com/ax1ron/Swift-OS
+
+Additional distribution channels may be designated by the authorized project maintainers.
+
+Users may download and use official releases in accordance with Section 4.
+
+Unauthorized redistribution, repackaging, mirroring, modification, or publication of official release materials containing the Licensed Materials is prohibited unless expressly authorized in writing.
+
+Users may freely share links directing others to official Swift OS download pages and repositories.
+
+Only releases published or expressly authorized by the authorized project maintainers may be represented as official Swift OS releases.
+
+This section does not restrict redistribution rights independently granted under third-party licenses.
+
+### 10. Third-Party Software and License Compatibility
+
+Swift OS incorporates or may incorporate third-party software and materials, including but not limited to the Linux kernel, Debian packages, Wine, drivers, firmware, libraries, browsers, fonts, icons, and graphical assets.
+
+Such components remain governed by their respective copyright notices, licenses, and applicable distribution requirements.
+
+This license does not replace, override, invalidate, or impose additional restrictions on rights granted under applicable third-party licenses.
+
+Where a conflict exists between this license and a third-party license, the applicable third-party license shall govern the corresponding component and any material required to be licensed under its terms.
+
+Components subject to the GNU General Public License, GNU Lesser General Public License, MIT License, Apache License, BSD licenses, or other third-party licenses retain their applicable licensing terms.
+
+Relevant third-party license texts, copyright notices, corresponding source code, source code availability information, and required attribution shall be provided through the accompanying LICENSES directory, THIRD_PARTY_NOTICES file, source code distribution, or other legally appropriate mechanisms.
+
+No provision of this license shall be interpreted as limiting rights that recipients independently possess under such third-party licenses.
+
+Materials that must be distributed under an applicable copyleft license shall not be subjected to incompatible restrictions under this license.
+
+### 11. Hosting Platform Permissions
+
+Swift OS may be hosted on GitHub or other source code hosting platforms.
+
+Permissions granted under the applicable terms of service of such platforms remain unaffected.
+
+Where the hosting platform permits users to view, reproduce, use, display, or fork a publicly accessible repository through its provided functionality, such activities are permitted to the extent required by the platform's applicable terms.
+
+Platform-provided permissions do not constitute a general license to reuse, commercially exploit, rebrand, or redistribute the Licensed Materials beyond the scope of those permissions.
+
+Creating a fork does not transfer copyright ownership or grant unrestricted rights to the original Swift OS materials.
+
+Authorized contributions through platform-provided mechanisms remain subject to Section 7.
+
+### 12. No Warranty
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, SWIFT OS AND THE LICENSED MATERIALS ARE PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY.
+
+THIS INCLUDES, WITHOUT LIMITATION, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, SECURITY, RELIABILITY, ACCURACY, COMPATIBILITY, AND AVAILABILITY.
+
+THE COPYRIGHT HOLDERS DO NOT WARRANT THAT SWIFT OS WILL OPERATE WITHOUT ERRORS, INTERRUPTIONS, SECURITY VULNERABILITIES, HARDWARE INCOMPATIBILITIES, OR DATA LOSS.
+
+Users are responsible for evaluating the suitability of Swift OS for their intended use and maintaining appropriate backups of important data.
+
+Nothing in this section excludes warranties or consumer rights that cannot lawfully be excluded.
+
+### 13. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDERS, PROJECT MAINTAINERS, DEVELOPERS, AND CONTRIBUTORS SHALL NOT BE LIABLE FOR DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES ARISING FROM OR RELATED TO THE USE OF, INABILITY TO USE, INSTALLATION OF, OR RELIANCE UPON SWIFT OS OR THE LICENSED MATERIALS.
+
+THIS INCLUDES, WITHOUT LIMITATION, LOSS OF DATA, LOSS OF PROFITS, BUSINESS INTERRUPTION, SYSTEM FAILURE, SECURITY INCIDENTS, AND HARDWARE OR SOFTWARE DAMAGE.
+
+These limitations apply regardless of the legal basis of the claim and whether the relevant parties have been advised of the possibility of such damages.
+
+Nothing in this license excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
+
+### 14. Support, Updates, and Availability
+
+The Copyright Holders and project maintainers are under no obligation to provide technical support, maintenance, updates, security patches, compatibility improvements, or continued access to Swift OS.
+
+The project may be modified, suspended, discontinued, or made unavailable at any time, subject to applicable law and the governance requirements described in Section 2.
+
+Future releases may be distributed under updated or different licensing terms with the necessary authorization of the Copyright Holders.
+
+Changes to future licensing terms do not automatically alter permissions already validly granted for earlier releases.
+
+Third-party licensing obligations remain unaffected.
+
+### 15. Termination and Enforcement
+
+To the extent permitted by applicable law, permissions granted under this license shall automatically terminate upon a material violation of its terms.
+
+Upon termination, the violating party must cease unauthorized use, reproduction, modification, and distribution of the Licensed Materials and remove unauthorized copies under their control, except where retention is permitted or required by applicable law.
+
+The Copyright Holders reserve the right to pursue lawful remedies for unauthorized use, copyright infringement, misrepresentation, or other violations of their intellectual property rights.
+
+Such remedies may include legally appropriate requests for removal of infringing materials and other remedies available under applicable law.
+
+Permissions may be reinstated through express written authorization from the relevant Copyright Holders.
+
+Termination does not affect rights independently granted under applicable third-party licenses or mandatory platform permissions.
+
+Provisions concerning ownership, intellectual property, restrictions, disclaimers, and limitation of liability shall survive termination to the extent legally enforceable.
+
+### 16. Requests for Permission
+
+Requests for additional rights, including commercial use, modification, redistribution, incorporation into another project, alternative licensing, or use of protected Swift OS branding, must be submitted through the official project repository:
+
+https://github.com/ax1ron/Swift-OS
+
+Permission concerning jointly owned Licensed Materials is valid only when expressly granted in writing by both ax1ron and zarv3n, or by an authorized representative acting with their documented approval.
+
+Permission concerning separately owned materials must be granted by the relevant rights holder.
+
+Failure to respond to a request does not constitute permission.
+
+Any permission granted is limited to its expressly stated scope, duration, and conditions.
+
+### 17. No Additional Rights
+
+Except for the permissions expressly granted under this license, no additional rights are granted, whether by implication, estoppel, or otherwise, to the extent permitted by applicable law.
+
+Public access to the source code, availability of official releases, acceptance of contributions, or failure to enforce a provision on a particular occasion shall not constitute a waiver of the Copyright Holders' rights.
+
+Nothing in this license restricts mandatory statutory rights, applicable copyright exceptions, lawful independent development, or rights granted under separate third-party licenses.
+
+### 18. Governing Law and Severability
+
+This license shall be governed by the laws of the Republic of Türkiye, subject to mandatory applicable legal protections and conflict-of-law requirements.
+
+Any provision found to be invalid, unlawful, or unenforceable shall be limited or severed to the minimum extent necessary.
+
+The remaining provisions shall continue in full force and effect.
+
+Nothing in this license deprives users of mandatory legal rights available under applicable law.
+
+### 19. Entire License
+
+This license constitutes the complete statement of permissions and restrictions applicable to the Licensed Materials, except where a separate written agreement, mandatory platform terms, or an applicable third-party license provides otherwise.
+
+No statement, representation, or informal communication shall modify these terms unless expressly authorized in writing by the relevant Copyright Holders.
+
+Any modification of the licensing terms governing jointly owned Licensed Materials requires the authorization of both Copyright Holders, subject to Section 2.
+
+The English-language version of this license shall prevail over translations in the event of an inconsistency, to the extent permitted by applicable law.
+
+---
+
+END OF SWIFT OS LICENSE
+
+Swift OS License v1.0 (SOSL-1.0)
+
+Copyright (c) 2027 ax1ron and zarv3n.
+All rights reserved.
+
+Official Project:
+https://github.com/ax1ron/Swift-OS
+
+Source-Available Software — Not an Open Source License.
+
+Unauthorized reuse, rebranding, redistribution, and commercial exploitation of the Licensed Materials are prohibited except where expressly permitted by this license or applicable law.
